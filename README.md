@@ -27,8 +27,6 @@ AI tools were used during development to improve productivity and support implem
 - **Claude:** Used to implement UI components, application functionality and frontend logic.
 - **ChatGPT:** Used to generate UI ideas, explore implementation approaches, research technical documentation and understand best practices.
 
-All generated suggestions and code were reviewed and adapted to the project requirements.
-
 ## Getting Started
 Requires Node.js 20.19+ or 22.12+.
 
